@@ -18,3 +18,6 @@ Recommend installing all dependencies
   * dap.nvim
   * dap-ui
   * dap-virtual-text
+
+# Tips
+Lots of commands relay on treesitter, which means you need to put your cursor in correct context to make the plugin more efficient
